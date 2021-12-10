@@ -1,6 +1,6 @@
 # Configuração do Amazon Linux 2
 
-1. Instalar Python3.8 e o banco de dados Postgresql 12
+1. Instalar Python3.8 
 
 ```bash
 sudo amazon-linux-extras enable python3.8
