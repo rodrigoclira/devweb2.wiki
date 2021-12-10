@@ -17,7 +17,7 @@ Criando um site no filezilla
 ![](https://i.imgur.com/XZ4yTMp.png)
 
 Acessando o site e transferindo os arquivos
-https://i.imgur.com/aiwYNI5.png
+![](https://i.imgur.com/aiwYNI5.png)
 
 4. Descompactação do pacote do projeto na pasta. Você pode usar o programa de linha de comando unzip . 
 
