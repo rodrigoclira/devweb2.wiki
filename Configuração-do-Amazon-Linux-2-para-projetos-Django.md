@@ -42,7 +42,6 @@ python3.8  manage.py createsuperuser
 ```bash
 python3.8 manage.py runserver 0.0.0.0:8000
 ```
-A porta 8000 precisa estar liberada no Security Group. 
 
 ou 
 
@@ -50,7 +49,8 @@ ou
 python manage.py runserver_plus --cert-file cert.crt 0.0.0.0:8000
 ```
 
-caso esteja rodando a aplicação que exija o https
+caso esteja rodando a aplicação que exija o https. Em ambos os casos, a porta 8000 precisa estar liberada no Security Group. 
+
 
 ## Fontes: 
 
