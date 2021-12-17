@@ -3,7 +3,10 @@ Aqui você vai encontrar tutorias para serem usados pelos em atividades desenvol
 
 ## AWS 
 
-- [Atualização do SQLite na Amazon Linux 2](https://github.com/rodrigoclira/devweb2/wiki/Atualizando-o-SQLITE-na-Amazon-Linux-2)
+[Configuração do EC2 com Amazon Linux (Django)](https://github.com/rodrigoclira/devweb2/wiki/Configura%C3%A7%C3%A3o-do-Amazon-Linux-2-para-projetos-Django): Passo a passo para configuração de um projeto Django na AWS. 
+
+[Atualização do SQLite na Amazon Linux 2](https://github.com/rodrigoclira/devweb2/wiki/Atualizando-o-SQLITE-na-Amazon-Linux-2): Atualização do SQLITE na Amazon Linux. 
 
 
-- [Do Zero a Implantação (API)](https://github.com/cassiobotaro/do_zero_a_implantacao)
+## API
+[Do Zero a Implantação (API)](https://github.com/cassiobotaro/do_zero_a_implantacao): Use a framework FastAPI e o Heroku para implantar uma aplicação. 
