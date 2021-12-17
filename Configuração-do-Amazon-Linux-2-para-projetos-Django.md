@@ -11,13 +11,8 @@ sudo yum install -y python38
 ```bash
 sudo yum install -y python38-devel libpq-devel gcc
 ```
-3. Transferência da projeto para a AWS usando filezilla ou scp
-
-Criando um site no filezilla
-![](https://i.imgur.com/XZ4yTMp.png)
-
-Acessando o site e transferindo os arquivos
-![](https://i.imgur.com/aiwYNI5.png)
+3. Transfirência do projeto para a AWS usando filezilla ou scp
+[Transferência de arquivo usando Filezilla](https://github.com/rodrigoclira/devweb2/wiki/Configurando-o-Filezilla-para-transfer%C3%AAncia-de-arquivos): 
 
 4. Descompactação do pacote do projeto na pasta. Você pode usar o programa de linha de comando unzip . 
 
