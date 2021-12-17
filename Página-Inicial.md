@@ -1,5 +1,5 @@
 Seja bem-vindo(a) ao Wiki da Disciplina de Desenvolvimento de Sistemas Web 2. 
-Aqui você vai encontrar tutorias para serem usados pelos em atividades desenvolvidas na disciplina. 
+Aqui você vai encontrar tutorias para serem usados nas atividades desenvolvidas na disciplina. 
 
 ## AWS 
 
