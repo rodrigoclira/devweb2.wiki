@@ -1,4 +1,4 @@
-# Atualizando o SQLITE no Amazon Linux 2.
+# Atualizando o SQLITE no Amazon Linux 2
 
 O django 3.x não suporta a versão do sqlite instalada no Amazon Linux 2. Para atualizar, baixe o pacote atualizado fedora  e instale-o na sua máquina. Depois disso será possível usar projetos com sqlite. 
 
