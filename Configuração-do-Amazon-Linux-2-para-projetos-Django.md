@@ -44,8 +44,13 @@ python3.8 manage.py runserver 0.0.0.0:8000
 ```
 A porta 8000 precisa estar liberada no Security Group. 
 
+ou 
 
+```
+python manage.py runserver_plus --cert-file cert.crt 0.0.0.0:8000
+```
 
+caso esteja rodando a aplicação que exija o https
 
 ## Fontes: 
 
