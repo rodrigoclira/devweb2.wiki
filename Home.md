@@ -11,6 +11,9 @@ Aqui você vai encontrar tutorias para serem usados nas atividades desenvolvidas
 ## API
 [Do Zero a Implantação (API)](https://github.com/cassiobotaro/do_zero_a_implantacao): Use a framework FastAPI e o Heroku para implantar uma aplicação. 
 
+## Microsserviços
+[Descomplicando o Docker (Livro)](https://github.com/badtuxx/DescomplicandoDocker)
+
 ## Utilitários
 
 [Transferência de arquivo usando Filezilla](https://github.com/rodrigoclira/devweb2/wiki/Configurando-o-Filezilla-para-transfer%C3%AAncia-de-arquivos): Descubra como transferir o seu arquivo para um servidor. 
