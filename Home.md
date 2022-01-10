@@ -12,7 +12,8 @@ Aqui você vai encontrar tutorias para serem usados nas atividades desenvolvidas
 [Do Zero a Implantação (API)](https://github.com/cassiobotaro/do_zero_a_implantacao): Use a framework FastAPI e o Heroku para implantar uma aplicação. 
 
 ## Microsserviços
-[Descomplicando o Docker (Livro)](https://github.com/badtuxx/DescomplicandoDocker)
+[Descomplicando o Docker (Livro)](https://github.com/badtuxx/DescomplicandoDocker): A proposta deste livro é ajudá-lo a construir ambientes utilizando containers com a ferramenta que está revolucionando as empresas de tecnologia ao redor do mundo.
+
 
 ## Utilitários
 
